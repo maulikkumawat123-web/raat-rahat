@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raat Rahat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Raat Rahat</h1>
+    <p>Saw someone sleeping in the cold? Tell our volunteers.</p>
+    <p class="warning">If someone is unconscious or very sick, call 112 first.</p>
+    <form id="report-form">
+      <input name="location" placeholder="Location / landmark" maxlength="200" required>
+      <input name="people" type="number" min="1" max="50" value="1" required>
+      <select name="need">
+        <option>Blanket</option>
+        <option>Warm clothes</option>
+        <option>Blanket and food</option>
+      </select>
+      <button>Send report</button>
+    </form>
+    <p id="message" role="status"></p>
+    <h2>Cases</h2>
+    <section id="cases"></section>
+  </main>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

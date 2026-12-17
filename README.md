@@ -1,2 +1,9 @@
-# raat-rahat
-Raat Rahat: an app built on AWS that helps volunteers get blankets to people sleeping outside on cold winter nights.
+# Raat Rahat
+
+Report people sleeping outside in the cold, so a volunteer can claim the case and deliver a blanket.
+
+## AWS
+API Gateway, Lambda (`backend/`), DynamoDB, SNS, Amplify.
+
+## AI tools used
+Claude (Anthropic)
